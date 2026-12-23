@@ -1,0 +1,9 @@
+meu-site-ar/
+├── index.html
+├── style.css
+├── script.js
+└── images/
+    ├── hero.jpg
+    ├── instalacao.jpg
+    ├── manutencao.jpg
+    └── preventiva.jpg
